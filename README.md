@@ -21,5 +21,5 @@ I turn raw data into answers a business can act on, using SQL, Excel and dashboa
 - Looking for fresher Data Analyst / Business Analyst roles
 
 ## 📫 Contact
-- LinkedIn: [your-profile-link](https://www.linkedin.com/in/your-profile)
+- LinkedIn: https://www.linkedin.com/in/suraj-s-kumar-64476719b/
 - Email: surajskumar443@gmail.com
